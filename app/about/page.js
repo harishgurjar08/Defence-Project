@@ -117,7 +117,7 @@ export default function AboutPage() {
               </a>
               <a
                 className="about-link-btn"
-                href="#"
+                href="https://harish-portfolio-eta.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ position: 'relative', zIndex: 10 }}
